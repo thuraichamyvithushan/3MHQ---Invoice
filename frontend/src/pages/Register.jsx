@@ -79,7 +79,7 @@ const Register = () => {
                 <div className="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-primary/10 rounded-full blur-[120px] opacity-50" />
             </div>
 
-            <div className="relative z-10 w-full max-w-md">
+            <div className="relative z-10 w-full max-w-4xl">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -119,7 +119,7 @@ const Register = () => {
                                                 name={field.name}
                                                 rows="2"
                                                 placeholder={field.placeholder}
-                                                className="w-full pl-12 pr-4 py-4 rounded-2xl bg-surface-100 border border-outline outline-none focus:ring-2 focus:ring-primary/50 text-white placeholder-slate-600 font-medium transition-all"
+                                                className="w-full pl-12 pr-4 py-4 rounded-2xl bg-surface-100 border border-outline outline-none focus:ring-2 focus:ring-primary/50 text-white placeholder-white/50 font-medium transition-all"
                                                 value={formData[field.name]}
                                                 onChange={handleChange}
                                             />

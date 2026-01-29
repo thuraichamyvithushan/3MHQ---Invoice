@@ -72,7 +72,7 @@ const Login = () => {
                                         type="email"
                                         required
                                         placeholder="Email address"
-                                        className="w-full pl-12 pr-4 py-4 rounded-2xl bg-surface-100 border border-outline outline-none focus:ring-2 focus:ring-primary/50 text-white placeholder-slate-600 transition-all"
+                                        className="w-full pl-12 pr-4 py-4 rounded-2xl bg-surface-100 border border-outline outline-none focus:ring-2 focus:ring-primary/50 text-white placeholder-white/50 transition-all"
                                         value={email}
                                         onChange={(e) => setEmail(e.target.value)}
                                     />
@@ -84,7 +84,7 @@ const Login = () => {
                                         type="password"
                                         required
                                         placeholder="Password"
-                                        className="w-full pl-12 pr-4 py-4 rounded-2xl bg-surface-100 border border-outline outline-none focus:ring-2 focus:ring-primary/50 text-white placeholder-slate-600 transition-all"
+                                        className="w-full pl-12 pr-4 py-4 rounded-2xl bg-surface-100 border border-outline outline-none focus:ring-2 focus:ring-primary/50 text-white placeholder-white/50 transition-all"
                                         value={password}
                                         onChange={(e) => setPassword(e.target.value)}
                                     />
