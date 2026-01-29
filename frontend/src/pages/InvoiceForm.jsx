@@ -185,7 +185,7 @@ const InvoiceForm = () => {
                 {/* Sticky Header */}
                 <div className="sticky top-16 z-40 -mx- px-4 py-4 bg-surface-100/80 backdrop-blur-xl border-b border-outline mb-8 flex items-center justify-between">
                     <div className="flex items-center space-x-4">
-                        <button onClick={() => navigate('/')} className="p-3 bg-surface-200 border border-outline hover:bg-surface-300 rounded-2xl transition-all">
+                        <button onClick={() => navigate('/')} className="p-3 bg-surface-200 border border-outline hover:bg-surface-300 rounded-xl transition-all">
                             <ArrowLeft className="h-5 w-5" />
                         </button>
                         <div>
@@ -197,7 +197,7 @@ const InvoiceForm = () => {
                         <button
                             onClick={handleSubmit}
                             disabled={loading}
-                            className="px-8 py-3 bg-gradient-to-r from-primary to-red-700 hover:to-red-600 text-white font-black rounded-2xl shadow-xl shadow-primary/20 transition-all flex items-center space-x-2 active:scale-95 disabled:opacity-50"
+                            className="px-8 py-3 bg-primary/20 text-primary font-bold rounded-xl border border-primary/30 shadow-[0_0_15px_rgba(248,180,74,0.1)] transition-all duration-300 hover:bg-primary/30 active:scale-95 flex items-center space-x-2 disabled:opacity-50"
                         >
                             {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : <Save className="h-4 w-4" />}
                             <span>{id ? 'UPDATE' : 'CREATE'}</span>
@@ -276,7 +276,7 @@ const InvoiceForm = () => {
                                 <button
                                     type="button"
                                     onClick={addItem}
-                                    className="p-2 bg-primary/10 text-primary rounded-xl hover:scale-110 transition-transform"
+                                    className="p-2.5 bg-primary/20 text-primary rounded-xl border border-primary/30 hover:bg-primary/30 transition-all duration-300"
                                 >
                                     <Plus className="h-5 w-5" />
                                 </button>

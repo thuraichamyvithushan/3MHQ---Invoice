@@ -114,7 +114,7 @@ const Profile = () => {
                 )}
 
                 {error && (
-                    <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} className="p-4 bg-red-500/10 border border-primary rounded-2xl text-red-400 font-bold">
+                    <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} className="p-4 bg-primary/10 border border-primary rounded-2xl text-primary font-bold">
                         {error}
                     </motion.div>
                 )}
@@ -166,7 +166,7 @@ const Profile = () => {
                         <button
                             type="submit"
                             disabled={loading}
-                            className="inline-flex items-center px-10 py-4 bg-gradient-to-r from-primary to-red-700 text-white font-black rounded-2xl shadow-[0_8px_30px_rgb(242,0,0,0.3)] transition-all hover:scale-105 active:scale-95 disabled:opacity-50"
+                            className="inline-flex items-center px-10 py-4 bg-primary/20 text-primary font-bold rounded-xl border border-primary/30 shadow-[0_0_15px_rgba(248,180,74,0.1)] transition-all duration-300 hover:bg-primary/30 active:scale-95 disabled:opacity-50"
                         >
                             {loading ? (
                                 <Loader2 className="h-5 w-5 animate-spin mr-2" />

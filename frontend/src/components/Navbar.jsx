@@ -31,14 +31,14 @@ const Navbar = () => {
                 <div className="flex justify-between h-16">
                     <div className="flex items-center">
                         <Link to="/" className="flex items-center space-x-2 group">
-                            <div className="p-2 rounded-lg shadow-lg shadow-red-500/10 group-hover:scale-110 transition-transform">
+                            <div className="p-2 rounded-lg shadow-lg shadow-primary/10 group-hover:scale-110 transition-transform">
                                 <img
                                     src={logo}
                                     alt="iTek Solutions"
                                     className="h-10 w-auto sm:h-11 md:h-12 object-contain"
                                 />
                             </div>
-                            <span className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-red-600 to-black dark:from-red-500 dark:to-white">
+                            <span className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-white dark:from-primary dark:to-white">
 
                             </span>
                         </Link>
@@ -73,7 +73,7 @@ const Navbar = () => {
                             </Link>
                             <button
                                 onClick={handleLogout}
-                                className="p-2 text-slate-500 hover:text-red-500 transition-colors"
+                                className="p-2 text-slate-500 hover:text-primary transition-colors"
                                 title="Logout"
                             >
                                 <LogOut className="h-5 w-5" />
@@ -107,7 +107,7 @@ const Navbar = () => {
                                     className={cn(
                                         "flex items-center px-4 py-3 rounded-xl text-base font-medium",
                                         location.pathname === item.path
-                                            ? "bg-red-500/10 text-primary dark:bg-red-500/20"
+                                            ? "bg-primary/10 text-primary dark:bg-primary/20"
                                             : "text-slate-600 dark:text-slate-400"
                                     )}
                                 >
@@ -122,7 +122,7 @@ const Navbar = () => {
                                     </div>
                                     <button
                                         onClick={handleLogout}
-                                        className="p-2 text-red-500"
+                                        className="p-2 text-primary"
                                     >
                                         <LogOut className="h-5 w-5" />
                                     </button>

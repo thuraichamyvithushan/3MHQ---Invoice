@@ -124,14 +124,14 @@ const Dashboard = () => {
                     <div className="flex flex-col sm:flex-row gap-4">
                         <button
                             onClick={handleDeleteAll}
-                            className="inline-flex items-center px-8 py-4 bg-surface-300 border border-outline text-slate-400 font-black rounded-2xl transition-all hover:bg-rose-500/10 hover:text-rose-500 hover:border-rose-500/20 active:scale-95 group"
+                            className="inline-flex items-center px-8 py-4 bg-surface-300 border border-outline text-slate-400 font-bold rounded-xl transition-all hover:bg-rose-500/10 hover:text-rose-500 hover:border-rose-500/20 active:scale-95 group"
                         >
                             <Trash2 className="h-5 w-5 mr-2" />
                             Delete All
                         </button>
                         <Link
                             to="/invoices/new"
-                            className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-primary to-red-700 text-white font-black rounded-2xl shadow-[0_8px_30px_rgb(242,0,0,0.3)] transition-all hover:scale-105 active:scale-95 group"
+                            className="flex items-center px-4 py-2 rounded-xl text-sm font-bold transition-all duration-300 bg-primary/20 text-primary border border-primary/30 shadow-[0_0_15px_rgba(248,180,74,0.1)] hover:bg-primary/30 group"
                         >
                             <Plus className="h-5 w-5 mr-2 group-hover:rotate-90 transition-transform" />
                             Create Invoice
@@ -167,10 +167,10 @@ const Dashboard = () => {
                                 key={f}
                                 onClick={() => setFilter(f)}
                                 className={cn(
-                                    "px-10 py-3 rounded-2xl text-sm font-black transition-all whitespace-nowrap tracking-widest",
+                                    "flex items-center px-4 py-2 rounded-xl text-sm font-bold transition-all duration-300",
                                     filter === f
-                                        ? "bg-primary text-white shadow-xl shadow-primary/20"
-                                        : "bg-surface-300 border border-outline text-slate-500 hover:text-white hover:border-slate-700"
+                                        ? "bg-primary/20 text-primary border border-primary/30 shadow-[0_0_15px_rgba(248,180,74,0.1)]"
+                                        : "text-slate-400 hover:text-white hover:bg-surface-300"
                                 )}
                             >
                                 {f.toUpperCase()}
@@ -183,7 +183,7 @@ const Dashboard = () => {
                         <input
                             type="text"
                             placeholder="Search invoices..."
-                            className="w-full pl-14 pr-6 py-4 bg-surface-200 border border-outline rounded-2xl outline-none focus:ring-2 focus:ring-primary/50 text-white placeholder-slate-600 font-bold"
+                            className="w-full pl-14 pr-6 py-4 bg-surface-200 border border-outline rounded-xl outline-none focus:ring-2 focus:ring-primary/50 text-white placeholder-slate-600 font-bold"
                             value={searchTerm}
                             onChange={(e) => setSearchTerm(e.target.value)}
                         />
@@ -269,7 +269,7 @@ const Dashboard = () => {
                                                     <button onClick={() => handleDownload(invoice._id, invoice.invoiceNumber)} className="p-3 bg-surface-300 rounded-xl text-slate-400 hover:text-white transition-colors" title="Download">
                                                         <Download className="h-4 w-4" />
                                                     </button>
-                                                    <Link to={`/invoices/view/${invoice._id}`} className="inline-flex items-center px-6 py-3 bg-primary text-white text-xs font-black rounded-xl hover:bg-red-700 transition-all shadow-lg shadow-primary/20" title="Preview">
+                                                    <Link to={`/invoices/view/${invoice._id}`} className="inline-flex items-center px-6 py-3 bg-primary/20 text-primary text-xs font-bold rounded-xl border border-primary/30 hover:bg-primary/30 transition-all duration-300 shadow-[0_0_15px_rgba(248,180,74,0.1)]" title="Preview">
                                                         <Eye className="h-4 w-4 mr-2" />
                                                         VIEW
                                                     </Link>

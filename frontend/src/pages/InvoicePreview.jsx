@@ -152,7 +152,7 @@ const InvoicePreview = () => {
                         <button
                             onClick={handleDownload}
                             disabled={downloading}
-                            className="px-4 md:px-8 py-2.5 md:py-3 bg-gradient-to-r from-primary to-red-700 hover:to-red-600 text-white font-black rounded-xl md:rounded-2xl shadow-xl shadow-primary/20 transition-all flex items-center space-x-2 active:scale-95 disabled:opacity-50 whitespace-nowrap"
+                            className="px-4 md:px-8 py-2.5 md:py-3 bg-primary/20 text-primary font-bold rounded-xl border border-primary/30 shadow-[0_0_15px_rgba(248,180,74,0.1)] transition-all duration-300 hover:bg-primary/30 active:scale-95 flex items-center space-x-2 disabled:opacity-50 whitespace-nowrap"
                         >
                             {downloading ? <Loader2 className="h-4 w-4 animate-spin" /> : <Download className="h-4 w-4" />}
                             <span className="text-xs md:text-sm">{downloading ? 'PREPARING...' : 'DOWNLOAD PDF'}</span>
@@ -361,7 +361,7 @@ const InvoicePreview = () => {
         .printable-content .text-slate-600 { color: #475569 !important; }
         .printable-content .text-slate-500 { color: #64748b !important; }
         .printable-content .text-slate-400 { color: #94a3b8 !important; }
-        .printable-content .text-primary { color: #f20000 !important; }
+        .printable-content .text-primary { color: #f8b44a !important; }
         .printable-content .border-slate-900 { border-color: #0f172a !important; }
         .printable-content .border-slate-700 { border-color: #334155 !important; }
         .printable-content .border-slate-200 { border-color: #e2e8f0 !important; }
