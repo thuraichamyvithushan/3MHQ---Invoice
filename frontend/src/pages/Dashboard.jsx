@@ -266,9 +266,7 @@ const Dashboard = () => {
                                                     </button>
                                                 </div>
                                                 <div className="flex gap-3">
-                                                    <button onClick={() => handleDownload(invoice._id, invoice.invoiceNumber)} className="p-3 bg-surface-300 rounded-xl text-slate-400 hover:text-white transition-colors" title="Download">
-                                                        <Download className="h-4 w-4" />
-                                                    </button>
+                                                    
                                                     <Link to={`/invoices/view/${invoice._id}`} className="inline-flex items-center px-6 py-3 bg-primary/20 text-primary text-xs font-bold rounded-xl border border-primary/30 hover:bg-primary/30 transition-all duration-300 shadow-[0_0_15px_rgba(248,180,74,0.1)]" title="Preview">
                                                         <Eye className="h-4 w-4 mr-2" />
                                                         VIEW
